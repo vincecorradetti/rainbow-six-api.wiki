@@ -5,8 +5,8 @@ All of the objects have methods that must be called **sequentially**. Each metho
 
 ## Example
 ```js
-   var newAccount = account.createAccount(email, password, platform); 
-   async function print() { 
+var newAccount = account.createAccount(email, password, platform); 
+async function print() { 
    var session1 = await session.createSession(newAccount).catch(e => { console.log(e) }); 
    let player = players.createPlayer('OryxGaming_'); 
    let response = await players.getPlayerInfo(player, session1).catch(e => { console.log(e) }); 
