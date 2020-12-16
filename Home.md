@@ -23,7 +23,6 @@ var season = '1';
 async function print() { 
    var session = await r6api.createSession(account).catch(e => { throw new Error(e) }); 
    var player = r6api.createPlayer(username, platform); 
-   player = r6api.players[0];
    await r6api.setPlayerId(player, session).catch(e => { throw new Error(e) }); 
    var neonDawnStats = await r6api.getStatsBySeason(player, session, season).catch(e => { throw new Error(e) }); 
    console.log(neonDawnStats); 
