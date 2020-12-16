@@ -29,4 +29,5 @@ var session = {
     token: 'someSessionTicket',
     startDate: startDate(),
     endDate: endDate(),
+}
 ```
