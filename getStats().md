@@ -8,4 +8,4 @@ It provides general stats such as highest MMR, current MMR, and kills of the cur
 
 # Returns
 
-A promise. If `fulfilled`, resolves the server's response.
+A `promise`. If `fulfilled`, resolves the server's response.
