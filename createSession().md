@@ -1,6 +1,6 @@
 # Arguments
 
-An account object
+An `account` object
 
 # Functionality
 
