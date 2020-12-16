@@ -5,14 +5,20 @@ All of the objects have methods that must be called **sequentially**. Each metho
 
 ## Example
 ```js
-var newAccount = account.createAccount(email, password, platform); 
-async function print() { 
-   var session1 = await session.createSession(newAccount).catch(e => { console.log(e) }); 
-   var player = players.createPlayer(validUsername); 
-   var response = await players.getPlayerInfo(player, session1).catch(e => { console.log(e) }); 
-   var summary = await players.getPlayerRank(player, session1).catch(e => { console.log(e) }); 
-   console.log(summary); 
-}
+const r6api = require('./api.js');
 
+//creates an account
+var account = account.createAccount(email, password, platform);
+//Neon Dawn is technically '1' in Ubi's request structure
+var season = '1';
+
+//sequential requests
+async function print() { 
+   var session = await r6api.createSession(account).catch(e => { throw new Error(e) }); 
+   var player = r6api.createPlayer('aValidUsername'); 
+   await r6api.setPlayerId(player, session).catch(e => { throw new Error(e) }); 
+   var neonDawnStats = await players.getStatsBySeason(player, session, season).catch(e => { throw new Error(e) }); 
+   console.log(neonDawnStats); 
+}
 print();
 ```
