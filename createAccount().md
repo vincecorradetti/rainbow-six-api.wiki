@@ -1,6 +1,6 @@
-#Arguments
+# Arguments
 
-A valid username, password, and account platform
+A **valid** Ubisoft username, password, and account platform
 
 # Return
 
