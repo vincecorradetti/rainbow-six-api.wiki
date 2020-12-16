@@ -15,7 +15,7 @@ Change `let months = 2` to what you would like.
 # endDate()
 
 Similar to `startDate()`, but specifies the end of the date range you want to fetch statistics for. By default I made it one day, as that is what the Ubisoft does by default.
-Change `let days = 1;` to what you would like.
+Change `let days = 1` to what you would like.
 
 # Return
 
