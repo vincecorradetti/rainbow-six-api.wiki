@@ -9,6 +9,7 @@ const r6api = require('./api.js');
 
 //creates an account
 var account = account.createAccount(email, password, platform);
+
 //Neon Dawn is technically '1' in Ubi's request structure
 var season = '1';
 
