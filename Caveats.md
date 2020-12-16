@@ -1,5 +1,4 @@
-#Too many requests
-
+# Too many requests
 If you make too many requests with the api, Ubisoft will automatically place a 'cooldown' on your account. You'll likely get the error:
 ```js
 Error: TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value "undefined" for header "
