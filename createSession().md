@@ -1,6 +1,6 @@
 # Arguments
 
-An `account` object
+An [account object](https://github.com/vince1444/r6-api/wiki/createAccount()).
 
 # Functionality
 
