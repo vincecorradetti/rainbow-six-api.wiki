@@ -4,7 +4,18 @@ An account object
 
 # Functionality
 
+Creates a session that allows you to make requests to the stats' server. Required.
 
+# startDate()
+
+For the `getStatsByOperator()` function, Ubisoft requires you to add a start and end date so that it can pull stats from that date range.
+The start date is where it will begin to look for operator stats. By default, I made it 2 months back from the current program execution date.
+Change `let months = 2` to what you would like.
+
+# endDate()
+
+Similar to `startDate()`, but specifies the end of the date range you want to fetch statistics for. By default I made it one day, as that is what the Ubisoft does by default.
+Change `let days = 1;` to what you would like.
 
 # Return
 
