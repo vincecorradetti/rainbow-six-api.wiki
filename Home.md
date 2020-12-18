@@ -21,10 +21,9 @@ var season = '1';
 
 //sequential requests
 async function print() { 
-   var session = await r6api.createSession(account).catch(e => { throw new Error(e) }); 
-   var player = r6api.createPlayer(username, platform); 
-   await r6api.setPlayerId(player, session).catch(e => { throw new Error(e) }); 
-   var neonDawnStats = await r6api.getStatsBySeason(player, session, season).catch(e => { throw new Error(e) }); 
+   let session = await r6api.createSession(account).catch(e => { console.error(e) }); 
+   let player = await r6api.createPlayer(username, platform, session).catch(e => { console.error(e) }); 
+   let neonDawnStats = await r6api.getStats(player, session, season).catch(e => { console.error(e) }); 
    console.log(neonDawnStats); 
 }
 print();
