@@ -1,6 +1,6 @@
 # Arguments
 
-A **valid** username and platform
+A **valid** username, platform, and `session` object
 
 # Functionality
 
@@ -13,7 +13,7 @@ Returns a `player` object:
 var player = {
     username: name,
     platform: platform,
-    id: null,
+    id: <server's profileId>,
     rank: null,
     kills: null,
     deaths: null
