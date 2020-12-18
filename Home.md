@@ -5,8 +5,10 @@ All of the objects have methods that must be called **sequentially**. Each metho
 
 ## Example
 ```js
+//if you're using from github
 const r6api = require('./api.js');
-
+//if you're using from npm
+const r6api = require('@vince144/r6-api');
 
 var email = 'aValidEmail';
 var password = 'aValidPassword';
